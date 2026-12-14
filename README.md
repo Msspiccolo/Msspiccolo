@@ -2,7 +2,7 @@
 # Olá, eu sou a Maria Stella! 👋
 
 ## 🚀 Sobre mim
-Eu sou estudante de Sistema de Informação da Uniara, tenho 21 anos👩🏻‍💻
+Eu sou graduada em Sistema de Informação, tenho 24 anos👩🏻‍💻
 Sou formada na instituição ETEC Paulino Botelho no curso Ensino Médio com habilitação técnica profissional em administração.
 
 ## 🛠 Habilidades
